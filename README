@@ -2,60 +2,58 @@
 
 Welcome to my Data Science & Analytics portfolio.
 
-This repository contains projects completed through graduate-level study, independent research, and personal exploration in analytics, machine learning, natural language processing, and generative AI.
+This repository serves as the landing page for projects completed through graduate-level study, independent research, and personal exploration in analytics, machine learning, natural language processing, and generative AI.
 
-Together, these projects represent a progression of technical skills—from statistical analysis and predictive modeling, through machine learning and customer analytics, to modern AI applications such as transformer models, Retrieval-Augmented Generation (RAG), and LLM-powered workflows. While each project addresses a different business problem, they share the same objective: applying data-driven methods to generate meaningful insights and practical solutions.
+These projects reflect a progression of technical skills—from statistical analysis and predictive modeling to machine learning, customer analytics, and modern AI applications such as transformer models, Retrieval-Augmented Generation (RAG), and LLM-powered workflows.
 
 ---
 
-## Portfolio Highlights
+## Featured Projects
 
-The repository currently includes projects in the following areas:
+| Project | Summary | Techniques |
+|---------|---------|------------|
+| **[CFPB Complaint Intelligence Pipeline](https://github.com/sophies-data-orchard/cfpb-complaint-intelligence-pipeline)** | End-to-end NLP pipeline for analyzing CFPB consumer complaints, including topic modeling, entity extraction, transformer-based classification, retrieval, and LLM-assisted triage. | NLP, Transformers, RAG, DSPy, FAISS |
+| **[Customer Lifestyle Segmentation](https://github.com/sophies-data-orchard/customer-lifestyle-segmentation)** | Developed interpretable customer lifestyle segments from transaction behavior using feature engineering and unsupervised learning for customer profiling and personalization. | Customer Analytics, PCA, Truncated SVD, K-Means, GMM |
+| **[Student Loan Analysis](https://github.com/sophies-data-orchard/student-loan-analysis)** | Explored factors associated with U.S. student loan balances through statistical analysis, regression modeling, and exploratory data analysis. | R, Regression, Statistical Modeling, EDA |
 
-### Statistical Analysis & Predictive Modeling
+*(Links will become active once the repositories are available.)*
+
+---
+
+## Technical Focus
+
+### Analytics
 - Exploratory Data Analysis (EDA)
-- Data Cleaning & Feature Engineering
-- Regression Analysis
-- Hypothesis Testing
+- Feature Engineering
+- Statistical Analysis & Hypothesis Testing
 - Predictive Modeling
 
-### Customer Analytics & Machine Learning
+### Machine Learning
 - Customer Segmentation
 - Behavioral Analytics
-- Unsupervised Learning
-- Dimensionality Reduction (PCA, Truncated SVD)
-- Model Evaluation & Interpretation
+- Clustering
+- Dimensionality Reduction
+- Model Evaluation
 
-### Natural Language Processing & Generative AI
+### NLP & Generative AI
 - Topic Modeling
 - Named Entity Recognition (NER)
 - Transformer-based Text Classification
 - Retrieval-Augmented Generation (RAG)
-- LLM Prompt Optimization with DSPy
-
-Each project includes the business context, methodology, implementation, key findings, limitations, and opportunities for future improvement.
+- LLM Prompt Optimization (DSPy)
 
 ---
 
 ## Technologies
 
-### Programming Languages
+**Languages**
+
 - Python
 - SQL (T-SQL)
 - R
 
-### Analytics & Machine Learning
-- Statistical Analysis
-- Feature Engineering
-- Regression
-- Clustering
-- Dimensionality Reduction
-- Natural Language Processing (NLP)
-- Transformer Models
-- Retrieval-Augmented Generation (RAG)
-- Large Language Models (LLMs)
+**Frameworks & Libraries**
 
-### Frameworks & Libraries
 - scikit-learn
 - Hugging Face Transformers
 - spaCy
@@ -63,7 +61,8 @@ Each project includes the business context, methodology, implementation, key fin
 - DSPy
 - SciPy
 
-### Data Visualization & Development
+**Visualization & Development**
+
 - Plotly
 - Matplotlib
 - Jupyter Notebook
@@ -75,41 +74,22 @@ Each project includes the business context, methodology, implementation, key fin
 
 Across these projects, I emphasize:
 
-- Understanding the business problem before selecting analytical methods
+- Starting with the business problem before selecting analytical methods
 - Building reproducible and well-documented workflows
 - Applying appropriate statistical and machine learning techniques
-- Evaluating results using transparent and rigorous methodologies
+- Evaluating results using rigorous and transparent methodologies
 - Communicating findings through interpretable analyses and actionable recommendations
 
-Several projects also document unsuccessful experiments, debugging processes, and iterative improvements to evaluation methods. These are intentionally preserved because they reflect how real analytical work evolves—from initial hypotheses to validated conclusions.
-
----
-
-## Repository Organization
-
-Each project resides in its own folder with a dedicated README describing:
-
-- Problem statement
-- Dataset overview
-- Methodology
-- Implementation
-- Results
-- Key takeaways
-- Future improvements
-
-Most projects are designed to be reproducible and include setup instructions where applicable.
+Where appropriate, projects also document unsuccessful experiments, debugging processes, and methodological refinements. These are intentionally preserved because they reflect how analytical work evolves—from initial hypotheses to validated conclusions.
 
 ---
 
 ## About
 
-I enjoy solving practical business problems through data by combining analytical rigor with modern machine learning and AI techniques. My interests include customer analytics, applied machine learning, natural language processing, and generative AI, with a focus on developing interpretable, data-driven solutions.
+I'm interested in applying data science to solve practical business problems through statistical analysis, machine learning, natural language processing, and generative AI. My goal is to develop solutions that balance technical rigor, interpretability, and business value.
 
 ---
 
-## Contact
+## Connect
 
-Thank you for visiting my portfolio. Feedback, discussions, and collaboration opportunities are always welcome.
-
-- **LinkedIn:** *www.linkedin.com/in/sygu380*
-
+- **LinkedIn:** https://www.linkedin.com/in/sygu380
