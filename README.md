@@ -8,7 +8,7 @@ These projects reflect a progression of technical skills—from statistical anal
 
 ---
 
-## Featured Projects
+## 🚀 Featured Projects
 
 | Project | Summary | Techniques |
 |---------|---------|------------|
@@ -20,7 +20,7 @@ These projects reflect a progression of technical skills—from statistical anal
 
 ---
 
-## Technical Focus
+## 🛠️ Technologies
 
 ### Analytics
 - Exploratory Data Analysis (EDA)
@@ -44,7 +44,7 @@ These projects reflect a progression of technical skills—from statistical anal
 
 ---
 
-## Technologies
+## 🛠️ Technologies
 
 **Languages**
 
@@ -70,7 +70,7 @@ These projects reflect a progression of technical skills—from statistical anal
 
 ---
 
-## Approach
+## 🔍 Approach
 
 Across these projects, I emphasize:
 
@@ -84,12 +84,12 @@ Where appropriate, projects also document unsuccessful experiments, debugging pr
 
 ---
 
-## About
+## 👋 About
 
 I'm interested in applying data science to solve practical business problems through statistical analysis, machine learning, natural language processing, and generative AI. My goal is to develop solutions that balance technical rigor, interpretability, and business value.
 
 ---
 
-## Connect
+## 📫 Connect
 
 - **LinkedIn:** https://www.linkedin.com/in/sygu380
