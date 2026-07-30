@@ -20,7 +20,7 @@ These projects reflect a progression of technical skills—from statistical anal
 
 ---
 
-## 🛠️ Technologies
+## 📈 Technical Focus
 
 ### Analytics
 - Exploratory Data Analysis (EDA)
